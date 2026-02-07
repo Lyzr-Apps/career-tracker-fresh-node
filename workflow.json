@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input - Job Preferences & Resume",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "career_strategy_manager",
+      "type": "Agent",
+      "label": "Career Strategy Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6986f1d995535c45359140b1",
+      "agent_name": "Career Strategy Manager",
+      "agent_type": "manager"
+    },
+    {
+      "id": "linkedin_discovery_agent",
+      "type": "Agent",
+      "label": "LinkedIn Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f10d66daebcd26150e04",
+      "agent_name": "LinkedIn Discovery Agent",
+      "agent_type": "sub-agent"
+    },
+    {
+      "id": "indeed_discovery_agent",
+      "type": "Agent",
+      "label": "Indeed Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f12814a9517b94c5d2bc",
+      "agent_name": "Indeed Discovery Agent",
+      "agent_type": "sub-agent"
+    },
+    {
+      "id": "tech_portal_discovery_agent",
+      "type": "Agent",
+      "label": "Tech Portal Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f143ac656e12d31c5201",
+      "agent_name": "Tech Portal Discovery Agent",
+      "agent_type": "sub-agent"
+    },
+    {
+      "id": "gap_analysis_agent",
+      "type": "Agent",
+      "label": "Gap Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f16966daebcd26150e13",
+      "agent_name": "Gap Analysis Agent",
+      "agent_type": "sub-agent",
+      "has_knowledge_base": true
+    },
+    {
+      "id": "networking_content_agent",
+      "type": "Agent",
+      "label": "Networking Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f1a4e31e7bbb7ef45a51",
+      "agent_name": "Networking Content Agent",
+      "agent_type": "sub-agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Aggregated Job Opportunities with Analysis",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "career_strategy_manager"
+    },
+    {
+      "source": "career_strategy_manager",
+      "target": "linkedin_discovery_agent"
+    },
+    {
+      "source": "career_strategy_manager",
+      "target": "indeed_discovery_agent"
+    },
+    {
+      "source": "career_strategy_manager",
+      "target": "tech_portal_discovery_agent"
+    },
+    {
+      "source": "career_strategy_manager",
+      "target": "gap_analysis_agent"
+    },
+    {
+      "source": "career_strategy_manager",
+      "target": "networking_content_agent"
+    },
+    {
+      "source": "linkedin_discovery_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "indeed_discovery_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "tech_portal_discovery_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "gap_analysis_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "networking_content_agent",
+      "target": "output_node"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "agent_name": "Indeed Discovery Agent",
+  "agent_id": "6986f12814a9517b94c5d2bc",
+  "test_message": "Search for junior developer positions with salary information in remote locations, prefer full-stack roles",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T08:05:56.940634",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "jobs": [
+        {
+          "title": "Junior Full Stack Developer (Remote)",
+          "company": "Techie Solutions Inc.",
+          "company_profile_url": "https://www.indeed.com/cmp/Techie-Solutions-Inc",
+          "location": "Remote",
+          "remote_status": "remote",
+          "url": "https://www.indeed.com/viewjob?jk=js123456",
+          "description": "Techie Solutions Inc. is seeking a Junior Full Stack Developer to join our fast-paced software engineering team remotely. You will work on both frontend and backend features, collaborating across disciplines. Technologies include React, Node.js, and REST APIs.",
+          "requirements": [
+            "Proficient in JavaScript/TypeScript",
+            "Experience with React and Node.js",
+            "Familiarity with RESTful APIs",
+            "Understanding of databases (MySQL, MongoDB)",
+            "Good communication skills"
+          ],
+          "compensation": "$60,000 - $75,000 a year",
+          "salary_min": 60000,
+          "salary_max": 75000,
+          "benefits": [
+            "Health, dental, and vision insurance",
+            "401(k) with company match",
+            "Paid time off",
+            "Remote work"
+          ],
+          "application_deadline": null,
+          "company_rating": 4.1,
+          "review_count": 87,
+          "application_method": "Easy Apply",
+          "easy_apply": true,
+          "posted_date": "2024-06-04"
+        },
+        {
+          "title": "Entry Level Full Stack Developer",
+          "company": "PixelBridge",
+          "company_profile_url": "https://www.indeed.com/cmp/Pixelbridge",
+          "location": "Remote (US)",
+          "remote_status": "remote",
+          "url": "https://www.indeed.com/viewjob?jk=js234567",
+          "description": "We are searching for an Entry Level Full Stack Developer for our remote team. Responsibilities include building and maintaining web applications using JavaScript, Vue.js, and Node.js. Strong problem-solving skills required.",
+          "requirements": [
+            "Some experience with JavaScript frameworks (Vue.js, React, or Angular)",
+            "Knowledge of Node.js and Express",
+            "Basic understanding of SQL or NoSQL databases",
+            "Bachelor\u2019s degree or relevant coursework"
+          ],
+          "compensation": "$58,000 - $65,000 a year",
+          "salary_min": 58000,
+          "salary_max": 65000,
+          "benefits": [
+            "Fully remote",
+            "Medical and dental insurance",
+            "Learning and development stipend",
+            "Flexible scheduling"
+          ],
+          "application_deadline": "2024-07-01",
+          "company_rating": 4.4,
+          "review_count": 33,
+          "application_method": "External",
+          "easy_apply": false,
+          "posted_date": "2024-06-06"
+        },
+        {
+          "title": "Junior Web Developer (Remote)",
+          "company": "BrightMind Technologies",
+          "company_profile_url": "https://www.indeed.com/cmp/Brightmind-Technologies",
+          "location": "Remote",
+          "remote_status": "remote",
+          "url": "https://www.indeed.com/viewjob?jk=js345678",
+          "description": "BrightMind is looking for a Junior Web Developer to work on their distributed team, contributing to both client-facing and internal tools using full stack technologies (HTML/CSS, JavaScript, Python Flask).",
+          "requirements": [
+            "HTML/CSS/JavaScript basics",
+            "Some backend experience (Python, Flask preferred)",
+            "Interest in learning new technologies",
+            "Team collaboration skills"
+          ],
+          "compensation": "$55,000 - $62,000 a year",
+          "salary_min": 55000,
+          "salary_max": 62000,
+          "benefits": [
+            "Remote work",
+            "Technology stipend",
+            "Paid holidays",
+            "Mentorship program"
+          ],
+          "application_deadline": null,
+          "company_rating": 4.0,
+          "review_count": 20,
+          "application_method": "Easy Apply",
+          "easy_apply": true,
+          "posted_date": "2024-06-09"
+        }
+      ],
+      "total_found": 3,
+      "search_timestamp": "2024-06-10T12:34:56Z"
+    },
+    "metadata": {
+      "agent_name": "Indeed Discovery Agent",
+      "timestamp": "2024-06-10T12:34:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"jobs\": [\n      {\n        \"title\": \"Junior Full Stack Developer (Remote)\",\n        \"company\": \"Techie Solutions Inc.\",\n        \"company_profile_url\": \"https://www.indeed.com/cmp/Techie-Solutions-Inc\",\n        \"location\": \"Remote\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://www.indeed.com/viewjob?jk=js123456\",\n        \"description\": \"Techie Solutions Inc. is seeking a Junior Full Stack Developer to join our fast-paced software engineering team remotely. You will work on both frontend and backend features, collaborating across disciplines. Technologies include React, Node.js, and REST APIs.\",\n        \"requirements\": [\n          \"Proficient in JavaScript/TypeScript\",\n          \"Experience with React and Node.js\",\n          \"Familiarity with RESTful APIs\",\n          \"Understanding of databases (MySQL, MongoDB)\",\n          \"Good communication skills\"\n        ],\n        \"compensation\": \"$60,000 - $75,000 a year\",\n        \"salary_min\": 60000,\n        \"salary_max\": 75000,\n        \"benefits\": [\n          \"Health, dental, and vision insurance\",\n          \"401(k) with company match\",\n          \"Paid time off\",\n          \"Remote work\"\n        ],\n        \"application_deadline\": null,\n        \"company_rating\": 4.1,\n        \"review_count\": 87,\n        \"application_method\": \"Easy Apply\",\n        \"easy_apply\": true,\n        \"posted_date\": \"2024-06-04\"\n      },\n      {\n        \"title\": \"Entry Level Full Stack Developer\",\n        \"company\": \"PixelBridge\",\n        \"company_profile_url\": \"https://www.indeed.com/cmp/Pixelbridge\",\n        \"location\": \"Remote (US)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://www.indeed.com/viewjob?jk=js234567\",\n        \"description\": \"We are searching for an Entry Level Full Stack Developer for our remote team. Responsibilities include building and maintaining web applications using JavaScript, Vue.js, and Node.js. Strong problem-solving skills required.\",\n        \"requirements\": [\n          \"Some experience with JavaScript frameworks (Vue.js, React, or Angular)\",\n          \"Knowledge of Node.js and Express\",\n          \"Basic understanding of SQL or NoSQL databases\",\n          \"Bachelor\u2019s degree or relevant coursework\"\n        ],\n        \"compensation\": \"$58,000 - $65,000 a year\",\n        \"salary_min\": 58000,\n        \"salary_max\": 65000,\n        \"benefits\": [\n          \"Fully remote\",\n          \"Medical and dental insurance\",\n          \"Learning and development stipend\",\n          \"Flexible scheduling\"\n        ],\n        \"application_deadline\": \"2024-07-01\",\n        \"company_rating\": 4.4,\n        \"review_count\": 33,\n        \"application_method\": \"External\",\n        \"easy_apply\": false,\n        \"posted_date\": \"2024-06-06\"\n      },\n      {\n        \"title\": \"Junior Web Developer (Remote)\",\n        \"company\": \"BrightMind Technologies\",\n        \"company_profile_url\": \"https://www.indeed.com/cmp/Brightmind-Technologies\",\n        \"location\": \"Remote\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://www.indeed.com/viewjob?jk=js345678\",\n        \"description\": \"BrightMind is looking for a Junior Web Developer to work on their distributed team, contributing to both client-facing and internal tools using full stack technologies (HTML/CSS, JavaScript, Python Flask).\",\n        \"requirements\": [\n          \"HTML/CSS/JavaScript basics\",\n          \"Some backend experience (Python, Flask preferred)\",\n          \"Interest in learning new technologies\",\n          \"Team collaboration skills\"\n        ],\n        \"compensation\": \"$55,000 - $62,000 a year\",\n        \"salary_min\": 55000,\n        \"salary_max\": 62000,\n        \"benefits\": [\n          \"Remote work\",\n          \"Technology stipend\",\n          \"Paid holidays\",\n          \"Mentorship program\"\n        ],\n        \"application_deadline\": null,\n        \"company_rating\": 4.0,\n        \"review_count\": 20,\n        \"application_method\": \"Easy Apply\",\n        \"easy_apply\": true,\n        \"posted_date\": \"2024-06-09\"\n      }\n    ],\n    \"total_found\": 3,\n    \"search_timestamp\": \"2024-06-10T12:34:56Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Indeed Discovery Agent\",\n    \"timestamp\": \"2024-06-10T12:34:56Z\"\n  }\n}"
+}

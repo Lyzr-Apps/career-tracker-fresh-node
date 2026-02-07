@@ -1,0 +1,195 @@
+{
+  "agent_name": "Networking Content Agent",
+  "agent_id": "6986f1a4e31e7bbb7ef45a51",
+  "agent_purpose": "networking_content",
+  "description": "Generates personalized networking and outreach content for job opportunities",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "job_title": "string",
+      "company": "string",
+      "connection_request": {
+        "message": "string",
+        "personalization_notes": "string"
+      },
+      "follow_up_email": {
+        "subject": "string",
+        "body": "string",
+        "best_time_to_send": "string"
+      },
+      "informational_interview_request": {
+        "subject": "string",
+        "body": "string",
+        "suggested_questions": [
+          "string"
+        ],
+        "timing_notes": "string"
+      },
+      "thank_you_template": {
+        "subject": "string",
+        "body": "string"
+      },
+      "application_follow_up": {
+        "subject": "string",
+        "body": "string",
+        "timing": "string"
+      },
+      "recruiter_outreach": {
+        "subject": "string",
+        "body": "string",
+        "tips": [
+          "string"
+        ]
+      },
+      "networking_strategy": {
+        "primary_contacts": [
+          "string"
+        ],
+        "approach_order": [
+          "string"
+        ],
+        "key_talking_points": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "job_title": "Software Engineer Intern",
+      "company": "Stripe",
+      "connection_request": {
+        "message": "Hi! I'm excited about Stripe\u2019s Payment Infrastructure team & the Software Engineer Intern role. I\u2019m passionate about APIs and scalable systems\u2014would love to connect and learn about your experience at Stripe!",
+        "personalization_notes": "Mentions specific team (Payment Infrastructure), technical interests (APIs, systems), and a desire to learn from their experience."
+      },
+      "follow_up_email": {
+        "subject": "Great Connecting \u2013 Interest in Stripe's Payment Infrastructure Intern Role",
+        "body": "Hi [Name],\n\nThank you for connecting! I\u2019m very interested in Stripe\u2019s mission to increase economic efficiency and simplify payments globally. My experience building scalable APIs and keen interest in payment systems align closely with the Software Engineer Intern opening on your Payment Infrastructure team. If you have a moment, I\u2019d appreciate any advice on preparing for this opportunity or insights into your team\u2019s work.\n\nThank you for your time, and I look forward to learning from you.\n\nBest regards,\n[Your Name]",
+        "best_time_to_send": "1-2 days after connecting"
+      },
+      "informational_interview_request": {
+        "subject": "Curious to Learn About Stripe's Payment Infrastructure Team",
+        "body": "Hi [Name],\n\nI\u2019m currently exploring opportunities in engineering internships and am particularly drawn to Stripe\u2019s impact in payments and API design. Would you be open to a 20\u201330 minute virtual chat about your experience and how Stripe\u2019s Payment Infrastructure team approaches technical challenges? I\u2019d love to hear more about your team\u2019s work, Stripe\u2019s culture, and any advice you might have for an aspiring intern.\n\nHappy to accommodate your schedule\u2014thank you so much for considering!\n\nBest,\n[Your Name]",
+        "suggested_questions": [
+          "How does your team approach building reliable payment infrastructure?",
+          "What are some unique technical challenges Stripe engineers face with APIs?",
+          "What skills or mindsets help interns succeed at Stripe?"
+        ],
+        "timing_notes": "Suggest sending mid-week (Tuesday\u2013Thursday mornings) for higher response rates"
+      },
+      "thank_you_template": {
+        "subject": "Thank You for Sharing Your Insights About Stripe",
+        "body": "Hi [Name],\n\nThank you for taking the time to share your experience on Stripe\u2019s Payment Infrastructure team. I gained valuable insights into how Stripe solves complex technical challenges and supports intern growth. I appreciate your guidance and hope to stay in touch!\n\nBest,\n[Your Name]"
+      },
+      "application_follow_up": {
+        "subject": "Following Up on Stripe Software Engineer Intern Application",
+        "body": "Hi [Recruiter's Name],\n\nI recently applied for the Software Engineer Intern position on Stripe\u2019s Payment Infrastructure team. I\u2019m very enthusiastic about Stripe\u2019s mission and my background in API design and backend systems. Please let me know if there\u2019s any other information I can provide. I look forward to the opportunity to be considered!\n\nBest regards,\n[Your Name]",
+        "timing": "5\u20137 days after initial application submission"
+      },
+      "recruiter_outreach": {
+        "subject": "Interest in Stripe Software Engineer Intern \u2013 Payment Infrastructure",
+        "body": "Hi [Recruiter Name],\n\nI\u2019m eager to pursue the Software Engineer Intern opportunity on Stripe\u2019s Payment Infrastructure team. With hands-on experience in backend engineering and a passion for building scalable APIs, I believe I can contribute to Stripe\u2019s mission. Could we connect to discuss the intern program or next steps in the process?\n\nThank you,\n[Your Name]",
+        "tips": [
+          "Reference Stripe\u2019s core platform values (e.g., user-first, technical excellence)",
+          "Mention recent news (e.g., product launches, company milestones) if possible",
+          "Follow up 3\u20135 days after initial outreach if no response"
+        ]
+      },
+      "networking_strategy": {
+        "primary_contacts": [
+          "Current Software Engineer Interns at Stripe",
+          "Engineers on Payment Infrastructure or API teams",
+          "Technical Recruiters"
+        ],
+        "approach_order": [
+          "Reach out to current/past interns for perspective",
+          "Contact engineers on targeted team",
+          "Connect with technical recruiter last"
+        ],
+        "key_talking_points": [
+          "Interest in payment infrastructure and API development",
+          "Alignment with Stripe\u2019s mission to simplify global payments",
+          "Curiosity about team workflows and internship learning experiences"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Networking Content Agent",
+      "timestamp": "2024-06-11T13:12:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:08:02.861790",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "job_title": "Software Engineer Intern",
+      "company": "Stripe",
+      "connection_request": {
+        "message": "Hi! I'm excited about Stripe\u2019s Payment Infrastructure team & the Software Engineer Intern role. I\u2019m passionate about APIs and scalable systems\u2014would love to connect and learn about your experience at Stripe!",
+        "personalization_notes": "Mentions specific team (Payment Infrastructure), technical interests (APIs, systems), and a desire to learn from their experience."
+      },
+      "follow_up_email": {
+        "subject": "Great Connecting \u2013 Interest in Stripe's Payment Infrastructure Intern Role",
+        "body": "Hi [Name],\n\nThank you for connecting! I\u2019m very interested in Stripe\u2019s mission to increase economic efficiency and simplify payments globally. My experience building scalable APIs and keen interest in payment systems align closely with the Software Engineer Intern opening on your Payment Infrastructure team. If you have a moment, I\u2019d appreciate any advice on preparing for this opportunity or insights into your team\u2019s work.\n\nThank you for your time, and I look forward to learning from you.\n\nBest regards,\n[Your Name]",
+        "best_time_to_send": "1-2 days after connecting"
+      },
+      "informational_interview_request": {
+        "subject": "Curious to Learn About Stripe's Payment Infrastructure Team",
+        "body": "Hi [Name],\n\nI\u2019m currently exploring opportunities in engineering internships and am particularly drawn to Stripe\u2019s impact in payments and API design. Would you be open to a 20\u201330 minute virtual chat about your experience and how Stripe\u2019s Payment Infrastructure team approaches technical challenges? I\u2019d love to hear more about your team\u2019s work, Stripe\u2019s culture, and any advice you might have for an aspiring intern.\n\nHappy to accommodate your schedule\u2014thank you so much for considering!\n\nBest,\n[Your Name]",
+        "suggested_questions": [
+          "How does your team approach building reliable payment infrastructure?",
+          "What are some unique technical challenges Stripe engineers face with APIs?",
+          "What skills or mindsets help interns succeed at Stripe?"
+        ],
+        "timing_notes": "Suggest sending mid-week (Tuesday\u2013Thursday mornings) for higher response rates"
+      },
+      "thank_you_template": {
+        "subject": "Thank You for Sharing Your Insights About Stripe",
+        "body": "Hi [Name],\n\nThank you for taking the time to share your experience on Stripe\u2019s Payment Infrastructure team. I gained valuable insights into how Stripe solves complex technical challenges and supports intern growth. I appreciate your guidance and hope to stay in touch!\n\nBest,\n[Your Name]"
+      },
+      "application_follow_up": {
+        "subject": "Following Up on Stripe Software Engineer Intern Application",
+        "body": "Hi [Recruiter's Name],\n\nI recently applied for the Software Engineer Intern position on Stripe\u2019s Payment Infrastructure team. I\u2019m very enthusiastic about Stripe\u2019s mission and my background in API design and backend systems. Please let me know if there\u2019s any other information I can provide. I look forward to the opportunity to be considered!\n\nBest regards,\n[Your Name]",
+        "timing": "5\u20137 days after initial application submission"
+      },
+      "recruiter_outreach": {
+        "subject": "Interest in Stripe Software Engineer Intern \u2013 Payment Infrastructure",
+        "body": "Hi [Recruiter Name],\n\nI\u2019m eager to pursue the Software Engineer Intern opportunity on Stripe\u2019s Payment Infrastructure team. With hands-on experience in backend engineering and a passion for building scalable APIs, I believe I can contribute to Stripe\u2019s mission. Could we connect to discuss the intern program or next steps in the process?\n\nThank you,\n[Your Name]",
+        "tips": [
+          "Reference Stripe\u2019s core platform values (e.g., user-first, technical excellence)",
+          "Mention recent news (e.g., product launches, company milestones) if possible",
+          "Follow up 3\u20135 days after initial outreach if no response"
+        ]
+      },
+      "networking_strategy": {
+        "primary_contacts": [
+          "Current Software Engineer Interns at Stripe",
+          "Engineers on Payment Infrastructure or API teams",
+          "Technical Recruiters"
+        ],
+        "approach_order": [
+          "Reach out to current/past interns for perspective",
+          "Contact engineers on targeted team",
+          "Connect with technical recruiter last"
+        ],
+        "key_talking_points": [
+          "Interest in payment infrastructure and API development",
+          "Alignment with Stripe\u2019s mission to simplify global payments",
+          "Curiosity about team workflows and internship learning experiences"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Networking Content Agent",
+      "timestamp": "2024-06-11T13:12:00Z"
+    }
+  },
+  "test_passed": true
+}

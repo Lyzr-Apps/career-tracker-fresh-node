@@ -1,0 +1,197 @@
+{
+  "agent_name": "Tech Portal Discovery Agent",
+  "agent_id": "6986f143ac656e12d31c5201",
+  "test_message": "Find startup and tech opportunities for entry-level engineers on AngelList, Wellfound, and BuiltIn platforms",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T08:06:45.276038",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "jobs": [
+        {
+          "title": "Junior Software Engineer",
+          "company": "Tabby",
+          "company_url": "https://wellfound.com/company/tabby-careers",
+          "company_stage": "Series B",
+          "location": "Remote (Global, HQ Dubai, AE)",
+          "remote_status": "remote",
+          "url": "https://wellfound.com/jobs/4623813-junior-software-engineer",
+          "description": "Work with cross-functional teams to develop scalable payment solutions, participate in feature development and contribute to code reviews in a fast-growing fintech startup.",
+          "tech_stack": [
+            "Python",
+            "Django",
+            "AWS",
+            "PostgreSQL",
+            "React"
+          ],
+          "requirements": [
+            "1+ years experience in software engineering (internships count)",
+            "Solid understanding of Python and web frameworks",
+            "Experience with databases and REST APIs"
+          ],
+          "preferred_qualifications": [
+            "Familiarity with payments or fintech",
+            "Understanding of CI/CD pipelines",
+            "Previous remote work experience"
+          ],
+          "compensation": "$40,000\u2013$60,000",
+          "equity_offered": true,
+          "equity_details": "0.01% \u2013 0.05% equity",
+          "team_size": "150\u2013200",
+          "company_mission": "Tabby\u2019s mission is to reshape financial freedom in the shopping space across the Middle East and Africa by providing \u2018Buy Now, Pay Later\u2019 and next-gen payment experiences.",
+          "funding_info": "Series B, overall funding $275M+ (per Crunchbase 2024)",
+          "application_process": "Apply via Wellfound. Initial HR screen, followed by technical interview and team fit round.",
+          "posted_date": "2024-06-13",
+          "source_platform": "Wellfound"
+        },
+        {
+          "title": "Software Engineering Intern",
+          "company": "Orbit",
+          "company_url": "https://wellfound.com/company/orbit-labs",
+          "company_stage": "Seed",
+          "location": "San Francisco, CA (Remote Possible)",
+          "remote_status": "remote",
+          "url": "https://wellfound.com/jobs/4640093-software-engineer-intern",
+          "description": "Join the core engineering team to build product features in the community analytics space. Participate in code reviews and write production-quality TypeScript.",
+          "tech_stack": [
+            "TypeScript",
+            "Node.js",
+            "React",
+            "PostgreSQL",
+            "GraphQL"
+          ],
+          "requirements": [
+            "Current CS student or recent grad",
+            "Experience with JavaScript or TypeScript",
+            "Passion for communities and open source projects"
+          ],
+          "preferred_qualifications": [
+            "Contributions to open source",
+            "Startup or hackathon experience"
+          ],
+          "compensation": "$3,000/month (intern)",
+          "equity_offered": false,
+          "equity_details": null,
+          "team_size": "20",
+          "company_mission": "Orbit enables community teams to measure and grow their user base with actionable analytics.",
+          "funding_info": "Seed, raised $10M (YC-backed)",
+          "application_process": "Apply via Wellfound. Coding exercise followed by manager interview.",
+          "posted_date": "2024-06-07",
+          "source_platform": "Wellfound"
+        },
+        {
+          "title": "Entry Level Software Engineer",
+          "company": "Enzyme",
+          "company_url": "https://www.builtin.com/company/enzyme",
+          "company_stage": "Series A",
+          "location": "Remote (US Only)",
+          "remote_status": "remote",
+          "url": "https://www.builtin.com/job/engineering/software-engineer-i-remote/2399188",
+          "description": "Collaborate with senior engineers to automate compliance for fast-moving life science startups. Write code, design scalable APIs, and deploy new services.",
+          "tech_stack": [
+            "Ruby on Rails",
+            "React",
+            "PostgreSQL",
+            "AWS"
+          ],
+          "requirements": [
+            "0-2 years software engineering experience",
+            "Strong interest in automation and developer tools",
+            "Knowledge of at least one backend and one frontend language"
+          ],
+          "preferred_qualifications": [
+            "Interest or prior experience in health tech or biotech",
+            "Familiar with cloud services"
+          ],
+          "compensation": "$80,000\u2013$110,000",
+          "equity_offered": true,
+          "equity_details": "Standard early-stage equity package",
+          "team_size": "40\u201350",
+          "company_mission": "Enzyme automates FDA compliance for modern life science and medical device companies.",
+          "funding_info": "Series A, total funding $22M",
+          "application_process": "Apply via BuiltIn. Technical phone screen and pair programming.",
+          "posted_date": "2024-06-12",
+          "source_platform": "BuiltIn"
+        },
+        {
+          "title": "Founding Engineer (Entry Level)",
+          "company": "Payflow",
+          "company_url": "https://wellfound.com/company/payflow",
+          "company_stage": "Seed",
+          "location": "Madrid, Spain (Remote Europe)",
+          "remote_status": "remote",
+          "url": "https://wellfound.com/jobs/4620564-founding-engineer-junior",
+          "description": "Join as one of the first engineers and help build financial wellness tools for European SMEs. Full stack responsibilities and input on product design decisions.",
+          "tech_stack": [
+            "Node.js",
+            "React",
+            "AWS",
+            "MongoDB"
+          ],
+          "requirements": [
+            "1+ years programming experience (internships included)",
+            "Proficiency in JavaScript/TypeScript",
+            "Startup or student project experience"
+          ],
+          "preferred_qualifications": [
+            "Interest in fintech",
+            "UI/UX awareness"
+          ],
+          "compensation": "\u20ac32,000\u2013\u20ac40,000",
+          "equity_offered": true,
+          "equity_details": "0.1\u20130.25%",
+          "team_size": "10",
+          "company_mission": "Payflow empowers employees with instant access to earned wages, fostering financial resilience.",
+          "funding_info": "Seed, $4.8M raised (2023)",
+          "application_process": "Apply via Wellfound. Quick screening, short project assignment, then founder interview.",
+          "posted_date": "2024-06-10",
+          "source_platform": "Wellfound"
+        },
+        {
+          "title": "Junior Backend Engineer",
+          "company": "Supernormal",
+          "company_url": "https://wellfound.com/company/supernormal",
+          "company_stage": "Series A",
+          "location": "Remote (GMT-8 to GMT+2 preferred)",
+          "remote_status": "remote",
+          "url": "https://wellfound.com/jobs/4627850-junior-backend-engineer",
+          "description": "Build and maintain AI-powered meeting note features. Work on APIs, data pipelines, and scalability as part of an international distributed team.",
+          "tech_stack": [
+            "Python",
+            "FastAPI",
+            "AWS",
+            "MongoDB",
+            "Docker"
+          ],
+          "requirements": [
+            "Entry-level (0-2 years experience)",
+            "Some production Python experience",
+            "Eagerness to learn distributed systems"
+          ],
+          "preferred_qualifications": [
+            "Interest in AI/ML",
+            "Remote team experience"
+          ],
+          "compensation": "$60,000\u2013$75,000",
+          "equity_offered": true,
+          "equity_details": "0.03%\u20130.07%",
+          "team_size": "30",
+          "company_mission": "Supernormal is building next-generation AI note-taking and productivity tools for remote teams.",
+          "funding_info": "Series A, $12M raised",
+          "application_process": "Apply via Wellfound. Short project test and async interview process.",
+          "posted_date": "2024-06-14",
+          "source_platform": "Wellfound"
+        }
+      ],
+      "total_found": 5,
+      "search_timestamp": "2024-06-14T14:31:00Z"
+    },
+    "metadata": {
+      "agent_name": "Tech Portal Discovery Agent",
+      "timestamp": "2024-06-14T14:31:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"jobs\": [\n      {\n        \"title\": \"Junior Software Engineer\",\n        \"company\": \"Tabby\",\n        \"company_url\": \"https://wellfound.com/company/tabby-careers\",\n        \"company_stage\": \"Series B\",\n        \"location\": \"Remote (Global, HQ Dubai, AE)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://wellfound.com/jobs/4623813-junior-software-engineer\",\n        \"description\": \"Work with cross-functional teams to develop scalable payment solutions, participate in feature development and contribute to code reviews in a fast-growing fintech startup.\",\n        \"tech_stack\": [\"Python\", \"Django\", \"AWS\", \"PostgreSQL\", \"React\"],\n        \"requirements\": [\n          \"1+ years experience in software engineering (internships count)\",\n          \"Solid understanding of Python and web frameworks\",\n          \"Experience with databases and REST APIs\"\n        ],\n        \"preferred_qualifications\": [\n          \"Familiarity with payments or fintech\",\n          \"Understanding of CI/CD pipelines\",\n          \"Previous remote work experience\"\n        ],\n        \"compensation\": \"$40,000\u2013$60,000\",\n        \"equity_offered\": true,\n        \"equity_details\": \"0.01% \u2013 0.05% equity\",\n        \"team_size\": \"150\u2013200\",\n        \"company_mission\": \"Tabby\u2019s mission is to reshape financial freedom in the shopping space across the Middle East and Africa by providing \u2018Buy Now, Pay Later\u2019 and next-gen payment experiences.\",\n        \"funding_info\": \"Series B, overall funding $275M+ (per Crunchbase 2024)\",\n        \"application_process\": \"Apply via Wellfound. Initial HR screen, followed by technical interview and team fit round.\",\n        \"posted_date\": \"2024-06-13\",\n        \"source_platform\": \"Wellfound\"\n      },\n      {\n        \"title\": \"Software Engineering Intern\",\n        \"company\": \"Orbit\",\n        \"company_url\": \"https://wellfound.com/company/orbit-labs\",\n        \"company_stage\": \"Seed\",\n        \"location\": \"San Francisco, CA (Remote Possible)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://wellfound.com/jobs/4640093-software-engineer-intern\",\n        \"description\": \"Join the core engineering team to build product features in the community analytics space. Participate in code reviews and write production-quality TypeScript.\",\n        \"tech_stack\": [\"TypeScript\", \"Node.js\", \"React\", \"PostgreSQL\", \"GraphQL\"],\n        \"requirements\": [\n          \"Current CS student or recent grad\",\n          \"Experience with JavaScript or TypeScript\",\n          \"Passion for communities and open source projects\"\n        ],\n        \"preferred_qualifications\": [\n          \"Contributions to open source\",\n          \"Startup or hackathon experience\"\n        ],\n        \"compensation\": \"$3,000/month (intern)\",\n        \"equity_offered\": false,\n        \"equity_details\": null,\n        \"team_size\": \"20\",\n        \"company_mission\": \"Orbit enables community teams to measure and grow their user base with actionable analytics.\",\n        \"funding_info\": \"Seed, raised $10M (YC-backed)\",\n        \"application_process\": \"Apply via Wellfound. Coding exercise followed by manager interview.\",\n        \"posted_date\": \"2024-06-07\",\n        \"source_platform\": \"Wellfound\"\n      },\n      {\n        \"title\": \"Entry Level Software Engineer\",\n        \"company\": \"Enzyme\",\n        \"company_url\": \"https://www.builtin.com/company/enzyme\",\n        \"company_stage\": \"Series A\",\n        \"location\": \"Remote (US Only)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://www.builtin.com/job/engineering/software-engineer-i-remote/2399188\",\n        \"description\": \"Collaborate with senior engineers to automate compliance for fast-moving life science startups. Write code, design scalable APIs, and deploy new services.\",\n        \"tech_stack\": [\"Ruby on Rails\", \"React\", \"PostgreSQL\", \"AWS\"],\n        \"requirements\": [\n          \"0-2 years software engineering experience\",\n          \"Strong interest in automation and developer tools\",\n          \"Knowledge of at least one backend and one frontend language\"\n        ],\n        \"preferred_qualifications\": [\n          \"Interest or prior experience in health tech or biotech\",\n          \"Familiar with cloud services\"\n        ],\n        \"compensation\": \"$80,000\u2013$110,000\",\n        \"equity_offered\": true,\n        \"equity_details\": \"Standard early-stage equity package\",\n        \"team_size\": \"40\u201350\",\n        \"company_mission\": \"Enzyme automates FDA compliance for modern life science and medical device companies.\",\n        \"funding_info\": \"Series A, total funding $22M\",\n        \"application_process\": \"Apply via BuiltIn. Technical phone screen and pair programming.\",\n        \"posted_date\": \"2024-06-12\",\n        \"source_platform\": \"BuiltIn\"\n      },\n      {\n        \"title\": \"Founding Engineer (Entry Level)\",\n        \"company\": \"Payflow\",\n        \"company_url\": \"https://wellfound.com/company/payflow\",\n        \"company_stage\": \"Seed\",\n        \"location\": \"Madrid, Spain (Remote Europe)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://wellfound.com/jobs/4620564-founding-engineer-junior\",\n        \"description\": \"Join as one of the first engineers and help build financial wellness tools for European SMEs. Full stack responsibilities and input on product design decisions.\",\n        \"tech_stack\": [\"Node.js\", \"React\", \"AWS\", \"MongoDB\"],\n        \"requirements\": [\n          \"1+ years programming experience (internships included)\",\n          \"Proficiency in JavaScript/TypeScript\",\n          \"Startup or student project experience\"\n        ],\n        \"preferred_qualifications\": [\n          \"Interest in fintech\",\n          \"UI/UX awareness\"\n        ],\n        \"compensation\": \"\u20ac32,000\u2013\u20ac40,000\",\n        \"equity_offered\": true,\n        \"equity_details\": \"0.1\u20130.25%\",\n        \"team_size\": \"10\",\n        \"company_mission\": \"Payflow empowers employees with instant access to earned wages, fostering financial resilience.\",\n        \"funding_info\": \"Seed, $4.8M raised (2023)\",\n        \"application_process\": \"Apply via Wellfound. Quick screening, short project assignment, then founder interview.\",\n        \"posted_date\": \"2024-06-10\",\n        \"source_platform\": \"Wellfound\"\n      },\n      {\n        \"title\": \"Junior Backend Engineer\",\n        \"company\": \"Supernormal\",\n        \"company_url\": \"https://wellfound.com/company/supernormal\",\n        \"company_stage\": \"Series A\",\n        \"location\": \"Remote (GMT-8 to GMT+2 preferred)\",\n        \"remote_status\": \"remote\",\n        \"url\": \"https://wellfound.com/jobs/4627850-junior-backend-engineer\",\n        \"description\": \"Build and maintain AI-powered meeting note features. Work on APIs, data pipelines, and scalability as part of an international distributed team.\",\n        \"tech_stack\": [\"Python\", \"FastAPI\", \"AWS\", \"MongoDB\", \"Docker\"],\n        \"requirements\": [\n          \"Entry-level (0-2 years experience)\",\n          \"Some production Python experience\",\n          \"Eagerness to learn distributed systems\"\n        ],\n        \"preferred_qualifications\": [\n          \"Interest in AI/ML\",\n          \"Remote team experience\"\n        ],\n        \"compensation\": \"$60,000\u2013$75,000\",\n        \"equity_offered\": true,\n        \"equity_details\": \"0.03%\u20130.07%\",\n        \"team_size\": \"30\",\n        \"company_mission\": \"Supernormal is building next-generation AI note-taking and productivity tools for remote teams.\",\n        \"funding_info\": \"Series A, $12M raised\",\n        \"application_process\": \"Apply via Wellfound. Short project test and async interview process.\",\n        \"posted_date\": \"2024-06-14\",\n        \"source_platform\": \"Wellfound\"\n      }\n    ],\n    \"total_found\": 5,\n    \"search_timestamp\": \"2024-06-14T14:31:00Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Tech Portal Discovery Agent\",\n    \"timestamp\": \"2024-06-14T14:31:00Z\"\n  }\n}"
+}

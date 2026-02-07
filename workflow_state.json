@@ -1,0 +1,84 @@
+{
+  "workflow_name": "CareerPilot Job Discovery System",
+  "created_at": "2026-02-07T00:00:00Z",
+  "manager_agent": {
+    "agent_id": "6986f1d995535c45359140b1",
+    "name": "Career Strategy Manager",
+    "type": "manager",
+    "provider": "OpenAI",
+    "model": "gpt-4.1"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "6986f10d66daebcd26150e04",
+      "name": "LinkedIn Discovery Agent",
+      "type": "sub-agent",
+      "purpose": "job_discovery",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "agent_id": "6986f12814a9517b94c5d2bc",
+      "name": "Indeed Discovery Agent",
+      "type": "sub-agent",
+      "purpose": "job_discovery",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "agent_id": "6986f143ac656e12d31c5201",
+      "name": "Tech Portal Discovery Agent",
+      "type": "sub-agent",
+      "purpose": "job_discovery",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "agent_id": "6986f16966daebcd26150e13",
+      "name": "Gap Analysis Agent",
+      "type": "sub-agent",
+      "purpose": "gap_analysis",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "has_knowledge_base": true,
+      "knowledge_base": {
+        "rag_id": "6986f0fbde7de278e55d2c77",
+        "rag_name": "careerpilotresumesc7bl",
+        "description": "Stores user resumes for gap analysis against job descriptions"
+      }
+    },
+    {
+      "agent_id": "6986f1a4e31e7bbb7ef45a51",
+      "name": "Networking Content Agent",
+      "type": "sub-agent",
+      "purpose": "networking_content",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6986f0fbde7de278e55d2c77",
+      "rag_name": "careerpilotresumesc7bl",
+      "name": "career_pilot_resumes",
+      "description": "Stores user resumes for gap analysis against job descriptions",
+      "linked_agent": "6986f16966daebcd26150e13"
+    }
+  ],
+  "workflow_structure": {
+    "pattern": "manager-subagent",
+    "total_agents": 6,
+    "manager_count": 1,
+    "subagent_count": 5
+  },
+  "response_schemas": [
+    "response_schemas/linkedin_discovery_agent_response.json",
+    "response_schemas/indeed_discovery_agent_response.json",
+    "response_schemas/tech_portal_discovery_agent_response.json",
+    "response_schemas/gap_analysis_agent_response.json",
+    "response_schemas/networking_content_agent_response.json",
+    "response_schemas/career_strategy_manager_response.json"
+  ],
+  "status": "complete",
+  "last_updated": "2026-02-07T00:00:00Z"
+}

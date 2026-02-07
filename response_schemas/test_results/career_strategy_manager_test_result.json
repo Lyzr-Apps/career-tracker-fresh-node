@@ -1,0 +1,87 @@
+{
+  "agent_name": "Career Strategy Manager",
+  "agent_id": "6986f1d995535c45359140b1",
+  "test_message": "Run complete job discovery for a CS student with React/Node.js skills seeking San Francisco remote internships, minimum $25/hour, prefer startups",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T08:10:01.825140",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "discovered_jobs": [
+        {
+          "job_id": "sixfold-react24",
+          "title": "Software Engineering Intern (React/Node.js)",
+          "company": "Sixfold",
+          "location": "San Francisco, CA (Remote Available)",
+          "url": "https://www.linkedin.com/jobs/view/3915228334/",
+          "source": "LinkedIn",
+          "score": 95,
+          "compensation": "$28-$35/hour",
+          "remote_status": "remote",
+          "posted_date": "2024-06-06",
+          "gap_analysis": {
+            "match_score": 85,
+            "matched_skills": [
+              "React",
+              "Node.js",
+              "Modern JavaScript",
+              "Git",
+              "REST APIs"
+            ],
+            "missing_skills": [
+              "Professional internship experience",
+              "Production environment exposure"
+            ],
+            "talking_points": [
+              "Emphasize direct project experience with React/Node.js stack.",
+              "Show learning agility\u2014academic projects replicating real world.",
+              "Excitement for startup, ability to contribute across stack."
+            ]
+          },
+          "networking_templates": {
+            "connection_request": "Hi! As a CS student passionate about React/Node.js, I'm inspired by Sixfold\u2019s mission to drive smarter logistics. Interested in your Software Engineering Intern role\u2014would love to connect and learn more!",
+            "follow_up_email": "Hi [Name],\n\nThank you for connecting! As a CS student skilled in React/Node.js, I\u2019m excited by Sixfold\u2019s innovative approach to logistics. I\u2019m eager to contribute and learn in a startup setting. If you have a few minutes, I\u2019d love your insights on the engineering team\u2019s culture and projects. Would you be open to a quick coffee chat or sharing your experience?\n\nThank you again for your time!\n\nBest,\n[Your Name]",
+            "informational_interview": "Hi [Name],\n\nI\u2019m a CS student aiming to learn from innovative teams like Sixfold\u2019s. I\u2019d be grateful for 20-30 minutes of your time to discuss the software engineering intern experience\u2014your insights would mean a lot. I\u2019m especially interested in how your team leverages React/Node.js on logistics projects. I\u2019m flexible and happy to work around your schedule.\n\nThank you for considering!\n\nBest,\n[Your Name]"
+          },
+          "application_status": "shortlisted"
+        }
+      ],
+      "summary": {
+        "total_discovered": 11,
+        "total_shortlisted": 1,
+        "avg_match_score": 85,
+        "top_companies": [
+          "Sixfold"
+        ],
+        "common_skill_gaps": [
+          "Professional internship experience",
+          "Exposure to production environments"
+        ],
+        "recommended_actions": [
+          "Build and deploy a React/Node.js project live (show production/deployment exp)",
+          "Tailor resume and talking points for direct startup/stack fit",
+          "Begin networking with engineers and recruiters using templates above"
+        ]
+      },
+      "tracking_status": {
+        "last_search": "2024-06-14T17:25:00Z",
+        "next_scheduled_search": "2024-06-21T17:25:00Z",
+        "total_applications": 0
+      }
+    },
+    "metadata": {
+      "agent_name": "Career Strategy Manager",
+      "timestamp": "2024-06-14T18:30:00Z",
+      "sub_agents_used": [
+        "LinkedIn Discovery Agent",
+        "Indeed Discovery Agent",
+        "Tech Portal Discovery Agent",
+        "Gap Analysis Agent",
+        "Networking Content Agent"
+      ]
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"discovered_jobs\": [\n      {\n        \"job_id\": \"sixfold-react24\",\n        \"title\": \"Software Engineering Intern (React/Node.js)\",\n        \"company\": \"Sixfold\",\n        \"location\": \"San Francisco, CA (Remote Available)\",\n        \"url\": \"https://www.linkedin.com/jobs/view/3915228334/\",\n        \"source\": \"LinkedIn\",\n        \"score\": 95,\n        \"compensation\": \"$28-$35/hour\",\n        \"remote_status\": \"remote\",\n        \"posted_date\": \"2024-06-06\",\n        \"gap_analysis\": {\n          \"match_score\": 85,\n          \"matched_skills\": [\n            \"React\",\n            \"Node.js\",\n            \"Modern JavaScript\",\n            \"Git\",\n            \"REST APIs\"\n          ],\n          \"missing_skills\": [\n            \"Professional internship experience\",\n            \"Production environment exposure\"\n          ],\n          \"talking_points\": [\n            \"Emphasize direct project experience with React/Node.js stack.\",\n            \"Show learning agility\u2014academic projects replicating real world.\",\n            \"Excitement for startup, ability to contribute across stack.\"\n          ]\n        },\n        \"networking_templates\": {\n          \"connection_request\": \"Hi! As a CS student passionate about React/Node.js, I'm inspired by Sixfold\u2019s mission to drive smarter logistics. Interested in your Software Engineering Intern role\u2014would love to connect and learn more!\",\n          \"follow_up_email\": \"Hi [Name],\\n\\nThank you for connecting! As a CS student skilled in React/Node.js, I\u2019m excited by Sixfold\u2019s innovative approach to logistics. I\u2019m eager to contribute and learn in a startup setting. If you have a few minutes, I\u2019d love your insights on the engineering team\u2019s culture and projects. Would you be open to a quick coffee chat or sharing your experience?\\n\\nThank you again for your time!\\n\\nBest,\\n[Your Name]\",\n          \"informational_interview\": \"Hi [Name],\\n\\nI\u2019m a CS student aiming to learn from innovative teams like Sixfold\u2019s. I\u2019d be grateful for 20-30 minutes of your time to discuss the software engineering intern experience\u2014your insights would mean a lot. I\u2019m especially interested in how your team leverages React/Node.js on logistics projects. I\u2019m flexible and happy to work around your schedule.\\n\\nThank you for considering!\\n\\nBest,\\n[Your Name]\"\n        },\n        \"application_status\": \"shortlisted\"\n      }\n    ],\n    \"summary\": {\n      \"total_discovered\": 11,\n      \"total_shortlisted\": 1,\n      \"avg_match_score\": 85,\n      \"top_companies\": [\"Sixfold\"],\n      \"common_skill_gaps\": [\"Professional internship experience\", \"Exposure to production environments\"],\n      \"recommended_actions\": [\n        \"Build and deploy a React/Node.js project live (show production/deployment exp)\",\n        \"Tailor resume and talking points for direct startup/stack fit\",\n        \"Begin networking with engineers and recruiters using templates above\"\n      ]\n    },\n    \"tracking_status\": {\n      \"last_search\": \"2024-06-14T17:25:00Z\",\n      \"next_scheduled_search\": \"2024-06-21T17:25:00Z\",\n      \"total_applications\": 0\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Career Strategy Manager\",\n    \"timestamp\": \"2024-06-14T18:30:00Z\",\n    \"sub_agents_used\": [\n      \"LinkedIn Discovery Agent\",\n      \"Indeed Discovery Agent\",\n      \"Tech Portal Discovery Agent\",\n      \"Gap Analysis Agent\",\n      \"Networking Content Agent\"\n    ]\n  }\n}"
+}

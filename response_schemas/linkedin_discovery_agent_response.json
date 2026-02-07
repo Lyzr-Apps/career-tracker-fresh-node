@@ -1,0 +1,213 @@
+{
+  "agent_name": "LinkedIn Discovery Agent",
+  "agent_id": "6986f10d66daebcd26150e04",
+  "agent_purpose": "job_discovery",
+  "description": "Discovers and extracts LinkedIn job postings for entry-level SWE roles",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "jobs": [
+        {
+          "title": "string",
+          "company": "string",
+          "company_url": "string",
+          "location": "string",
+          "remote_status": "string",
+          "url": "string",
+          "description": "string",
+          "requirements": [
+            "string"
+          ],
+          "preferred_qualifications": [
+            "string"
+          ],
+          "application_deadline": "null",
+          "compensation": "string",
+          "company_size": "string",
+          "industry": "string",
+          "posted_date": "string"
+        }
+      ],
+      "total_found": "number",
+      "search_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "jobs": [
+        {
+          "title": "Software Engineer Intern - Summer 2024",
+          "company": "Plaid",
+          "company_url": "https://www.linkedin.com/company/plaid-inc/",
+          "location": "San Francisco, CA",
+          "remote_status": "hybrid",
+          "url": "https://www.linkedin.com/jobs/view/3929870121/",
+          "description": "Join Plaid as a Software Engineer Intern in Summer 2024! As an intern, you'll work closely with mentors to build financial tools and services impacting millions. Projects are assigned matching your technical strengths and may cover front-end or back-end development, data engineering, or infrastructure. You'll collaborate in a hybrid environment at our San Francisco office.",
+          "requirements": [
+            "Pursuing a BS, MS, or PhD degree in Computer Science or related technical field",
+            "Experience coding in JavaScript/TypeScript and frameworks like React or Node.js",
+            "Solid computer science fundamentals",
+            "Able to work in the US for the duration of the internship"
+          ],
+          "preferred_qualifications": [
+            "Knowledge of distributed systems",
+            "Familiarity with Python, Go, or Java"
+          ],
+          "application_deadline": null,
+          "compensation": "$46.15 - $73.08 per hour",
+          "company_size": "501-1,000 employees",
+          "industry": "Financial Services",
+          "posted_date": "2024-06-17"
+        },
+        {
+          "title": "Junior Software Engineer, Web",
+          "company": "Jane Technologies, Inc.",
+          "company_url": "https://www.linkedin.com/company/jane-technologies-inc/",
+          "location": "San Francisco Bay Area, CA",
+          "remote_status": "remote",
+          "url": "https://www.linkedin.com/jobs/view/3932303629/",
+          "description": "Jane Technologies is seeking a Junior Software Engineer to join the Web team and develop UIs for our e-commerce platform. You'll use modern front-end technologies to help millions shop for cannabis legally and safely.",
+          "requirements": [
+            "Experience with JavaScript and frameworks such as React or Vue.js",
+            "Basic understanding of TypeScript",
+            "Familiarity with Node.js environments",
+            "Strong problem-solving skills"
+          ],
+          "preferred_qualifications": [
+            "Experience with APIs and cloud deployment",
+            "Interest in e-commerce or retail technologies"
+          ],
+          "application_deadline": null,
+          "compensation": "$90,000 - $110,000 annual salary",
+          "company_size": "51-200 employees",
+          "industry": "Software Development",
+          "posted_date": "2024-06-14"
+        },
+        {
+          "title": "Entry Level Software Engineer (React/Node.js)",
+          "company": "Hearsay Systems",
+          "company_url": "https://www.linkedin.com/company/hearsay-systems/",
+          "location": "San Francisco, CA",
+          "remote_status": "hybrid",
+          "url": "https://www.linkedin.com/jobs/view/3930445006/",
+          "description": "Hearsay Systems is hiring an Entry Level Software Engineer to help build and scale our client engagement platform. The role involves full stack work, especially focusing on feature development and integrations using React and Node.js.",
+          "requirements": [
+            "BS in Computer Science, Software Engineering, or related field",
+            "Experience coding with React and Node.js",
+            "Working knowledge of TypeScript",
+            "0-2 years professional experience"
+          ],
+          "preferred_qualifications": [
+            "Familiarity with AWS or other cloud platforms",
+            "Experience with REST APIs"
+          ],
+          "application_deadline": null,
+          "compensation": "$92,000 - $117,000 annual salary",
+          "company_size": "201-500 employees",
+          "industry": "Information Technology & Services",
+          "posted_date": "2024-06-12"
+        }
+      ],
+      "total_found": 3,
+      "search_timestamp": "2024-06-18T16:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Discovery Agent",
+      "timestamp": "2024-06-18T16:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:05:33.488984",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "jobs": [
+        {
+          "title": "Software Engineer Intern - Summer 2024",
+          "company": "Plaid",
+          "company_url": "https://www.linkedin.com/company/plaid-inc/",
+          "location": "San Francisco, CA",
+          "remote_status": "hybrid",
+          "url": "https://www.linkedin.com/jobs/view/3929870121/",
+          "description": "Join Plaid as a Software Engineer Intern in Summer 2024! As an intern, you'll work closely with mentors to build financial tools and services impacting millions. Projects are assigned matching your technical strengths and may cover front-end or back-end development, data engineering, or infrastructure. You'll collaborate in a hybrid environment at our San Francisco office.",
+          "requirements": [
+            "Pursuing a BS, MS, or PhD degree in Computer Science or related technical field",
+            "Experience coding in JavaScript/TypeScript and frameworks like React or Node.js",
+            "Solid computer science fundamentals",
+            "Able to work in the US for the duration of the internship"
+          ],
+          "preferred_qualifications": [
+            "Knowledge of distributed systems",
+            "Familiarity with Python, Go, or Java"
+          ],
+          "application_deadline": null,
+          "compensation": "$46.15 - $73.08 per hour",
+          "company_size": "501-1,000 employees",
+          "industry": "Financial Services",
+          "posted_date": "2024-06-17"
+        },
+        {
+          "title": "Junior Software Engineer, Web",
+          "company": "Jane Technologies, Inc.",
+          "company_url": "https://www.linkedin.com/company/jane-technologies-inc/",
+          "location": "San Francisco Bay Area, CA",
+          "remote_status": "remote",
+          "url": "https://www.linkedin.com/jobs/view/3932303629/",
+          "description": "Jane Technologies is seeking a Junior Software Engineer to join the Web team and develop UIs for our e-commerce platform. You'll use modern front-end technologies to help millions shop for cannabis legally and safely.",
+          "requirements": [
+            "Experience with JavaScript and frameworks such as React or Vue.js",
+            "Basic understanding of TypeScript",
+            "Familiarity with Node.js environments",
+            "Strong problem-solving skills"
+          ],
+          "preferred_qualifications": [
+            "Experience with APIs and cloud deployment",
+            "Interest in e-commerce or retail technologies"
+          ],
+          "application_deadline": null,
+          "compensation": "$90,000 - $110,000 annual salary",
+          "company_size": "51-200 employees",
+          "industry": "Software Development",
+          "posted_date": "2024-06-14"
+        },
+        {
+          "title": "Entry Level Software Engineer (React/Node.js)",
+          "company": "Hearsay Systems",
+          "company_url": "https://www.linkedin.com/company/hearsay-systems/",
+          "location": "San Francisco, CA",
+          "remote_status": "hybrid",
+          "url": "https://www.linkedin.com/jobs/view/3930445006/",
+          "description": "Hearsay Systems is hiring an Entry Level Software Engineer to help build and scale our client engagement platform. The role involves full stack work, especially focusing on feature development and integrations using React and Node.js.",
+          "requirements": [
+            "BS in Computer Science, Software Engineering, or related field",
+            "Experience coding with React and Node.js",
+            "Working knowledge of TypeScript",
+            "0-2 years professional experience"
+          ],
+          "preferred_qualifications": [
+            "Familiarity with AWS or other cloud platforms",
+            "Experience with REST APIs"
+          ],
+          "application_deadline": null,
+          "compensation": "$92,000 - $117,000 annual salary",
+          "company_size": "201-500 employees",
+          "industry": "Information Technology & Services",
+          "posted_date": "2024-06-12"
+        }
+      ],
+      "total_found": 3,
+      "search_timestamp": "2024-06-18T16:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Discovery Agent",
+      "timestamp": "2024-06-18T16:00:00Z"
+    }
+  },
+  "test_passed": true
+}
